@@ -1,0 +1,64 @@
+.backgrounddesign .toptext{
+    animation: fadeUp 2s ease;
+}
+@keyframes fadeUp{
+    0%{
+        transform: translateX(-1000px);
+        opacity: 0;
+    } 100%{
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+.backgrounddesign .bottomtext{
+    animation: bottomAnim 2s ease;
+}
+@keyframes bottomAnim{
+    0%{
+        transform: translateX(300px);
+        opacity: 0;
+    } 100%{
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+.container .text{
+    animation: containerAnim 2s ease;
+}
+@keyframes containerAnim{
+     0%{
+        transform: translateY(-200px);
+        opacity: 0;
+    }
+    100%{
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+.bannerImage {
+    animation: bannerAnim 2s ease;
+}
+@keyframes bannerAnim{
+    0%{
+        transform: translateY(100px);
+        opacity: 0;
+    }
+    100%{
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+.navbar{
+    animation: navAnim 2s ease forwards;
+}
+@keyframes navAnim{
+    0%{
+        transform: translateY(100px);
+        opacity: 0;
+    }
+    100%{
+        transform: translateY(0);
+        opacity: 1;
+    }
+}

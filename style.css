@@ -1,0 +1,114 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', serif;
+}
+body{
+  overflow: hidden;
+  background-color: white;
+}
+.header{
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+.backgrounddesign{
+       width: 100%;
+       height: 100vh;
+       position: absolute;
+       font-size: 20rem;
+       font-weight: bolder;
+       z-index: -1;
+      
+}
+.backgrounddesign span{
+    background: linear-gradient(90deg, #007ede9a, #c300ff80);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.backgrounddesign .toptext{
+  position: absolute;
+  top: -190px;
+}
+.backgrounddesign .bottomtext{
+  position: absolute;
+  bottom: -150px;
+  right: -90px;
+}
+.brand img{
+  width: 75px;
+}
+.navbar{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 50px;
+  margin-left: 100px;
+  margin-right: 100px;
+}
+.navlinks{
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  font-size: 1.3rem;
+  font-family: 'Poppins', serif;
+}
+.navlinks a{
+  text-decoration: none;
+  position: relative;
+  color: black;
+}
+.container{
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  margin: 0 120px;
+}
+.text h1{
+  font-size: 5rem;
+  color: transparent;
+  -webkit-text-stroke: 2px #007ede9a;
+  
+}
+.text p{
+  color: grey;
+  font-size: 1.3rem;
+}
+.container a{
+  padding: 10px;
+  border-radius: 30px;
+  text-decoration: none;
+  color: rgb(233, 224, 224);
+  cursor: pointer;
+  background: linear-gradient(90deg, #007ede9a, #c300ff80);
+}
+.navlinks a::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: linear-gradient(90deg, #007ede, #c300ff);
+}
+
+.navlinks a:hover::after {
+  animation: underline 0.5s forwards ease;
+}
+
+@keyframes underline {
+  from {
+    width: 0;
+    opacity: 0;
+  }
+  to {
+    width: 100%;
+    opacity: 1;
+  }
+}
+
